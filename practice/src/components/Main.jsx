@@ -14,7 +14,7 @@ export default function Main() {
         name="Thierry"
         age={21}
         formation="Symfony"
-        isActive={fasle}
+        isActive={false}
       />
       <StudentCard
         name="Augustin"
